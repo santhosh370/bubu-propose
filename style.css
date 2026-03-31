@@ -1,0 +1,67 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #ffe5e5;
+}
+
+/*.main {
+    background-image: url("bg1.jpeg");
+}
+
+.no1 {
+    background-image: url("bg2.jpeg");
+}
+
+.no2 {
+    background-image: url("bg3.jpeg");
+}
+
+.no3 {
+    background-image: url("bg4.jpeg");
+}
+
+.yes {
+    background-image: url("bg5.jpeg");
+}*/
+
+.container{
+    display:flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap:20px;
+    max-width:500px;
+    margin:20px;
+}
+
+.tenor-gif-embed {
+    max-width: 200px;
+}
+
+.btn {
+    display: flex;
+    gap: 25px;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #111;
+    background: #fff;
+    padding: 10px 25px;
+    border-radius: 8px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+}
